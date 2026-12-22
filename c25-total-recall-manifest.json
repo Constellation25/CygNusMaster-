@@ -1,0 +1,25 @@
+{
+  "repo": "Constellation25/CygNusMaster-",
+  "stack": [
+    ".go(75)",
+    ".js(26)",
+    ".css(22)",
+    ".webp(21)"
+  ],
+  "what_it_does": "The LSP protocol exchanges json-encoded messages between the client and the server.",
+  "file_count": 193,
+  "gh_pages_url": "https://constellation25.github.io/CygNusMaster-/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/CygNusMaster-/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/CygNusMaster-/contributing.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/CygNusMaster-/implementation.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/CygNusMaster-/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/CygNusMaster-/contributing.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/CygNusMaster-/implementation.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/CygNusMaster-/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/CygNusMaster-/contributing.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/CygNusMaster-/implementation.md",
+    "recovered://ALL-FILES/termux_home/github_sync/CygNusMaster-/README.md"
+  ],
+  "synced_at": "2026-12-21T21:13:54.228913"
+}
